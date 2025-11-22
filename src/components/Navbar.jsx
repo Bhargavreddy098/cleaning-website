@@ -13,19 +13,19 @@ const navLinks = [
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [showDropdown, setShowDropdown] = useState(false);
-  const [dropdownTimeout, setDropdownTimeout] = useState(null);
-  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
-  const location = useLocation();
+  // const [showDropdown, setShowDropdown] = useState(false);
+  // const [dropdownTimeout, setDropdownTimeout] = useState(null);
+  // const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  // const location = useLocation();
 
-  const handleMouseEnter = () => {
-    clearTimeout(dropdownTimeout);
-    setShowDropdown(true);
-  };
+  // const handleMouseEnter = () => {
+  //   clearTimeout(dropdownTimeout);
+  //   setShowDropdown(true);
+  // };
 
-  const handleMouseLeave = () => {
-    setDropdownTimeout(setTimeout(() => setShowDropdown(false), 200));
-  };
+  // const handleMouseLeave = () => {
+  //   setDropdownTimeout(setTimeout(() => setShowDropdown(false), 200));
+  // };
 
   return (
     <nav className="bg-white shadow px-6 md:px-40 py-3 relative z-50">
